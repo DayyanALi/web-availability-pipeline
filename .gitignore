@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.sqlite
+*.sqlite3
+*.log
+.ipynb_checkpoints/
+data/output/
+data/raw/
+proxies.txt
+working_proxies.txt
